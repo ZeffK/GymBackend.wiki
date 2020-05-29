@@ -2,7 +2,7 @@
 ***
 #### **Good Practices**
 
-> _Always pull the master branch and then create a fork with a name sensible to your task/changes: eg: g-feature-login-route_
+> _Always pull the master branch and then create a branch with a name sensible to your task/changes: eg: g-feature-login-route_
 
 > **NEVER COMMIT DIRECTLY TO MASTER**
 
